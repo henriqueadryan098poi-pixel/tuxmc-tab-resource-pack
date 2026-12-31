@@ -3,8 +3,8 @@
     {
       "type": "bitmap",
       "file": "minecraft:font/tuxmc.png",
-      "height": 73,
-      "ascent": 73,
+      "height": 64,
+      "ascent": 64,
       "chars": ["\uE100\uE101\uE102\uE103\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"]
     }
   ]
