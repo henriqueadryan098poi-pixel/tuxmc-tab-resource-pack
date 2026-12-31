@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/tuxmc.png",
+      "ascent": 32,
+      "height": 64,
+      "chars": ["\uE000"]
+    }
+  ]
+}
