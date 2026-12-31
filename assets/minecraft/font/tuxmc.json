@@ -1,0 +1,10 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/tuxmc.png",
+      "height": 64,
+      "chars": ["\uE100\uE101\uE102\uE103\uE104\uE105\uE106\uE107\uE108\uE109\uE10A\uE10B"]
+    }
+  ]
+}
